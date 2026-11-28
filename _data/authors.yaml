@@ -30,7 +30,10 @@
       url: https://www.youtube.com/@aila-ngo
     - title: AILA Blueky
       icon: fab fa-bluesky
-      url:  https://bsky.app/profile/aila.social      
+      url:  https://bsky.app/profile/aila.social
+    - title: AILA on Mastodon
+      icon: fab fa-mastodon
+      url: https://social.lol/@aila
 
 - key: adamdjbrett
   name: "Adam DJ Brett"
