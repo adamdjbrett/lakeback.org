@@ -7,7 +7,7 @@ import markdownIt from 'markdown-it';
 import markdownItAnchor from "markdown-it-anchor";
 import pluginFilters from "./_config/filters.js";
 import { execFileSync } from "node:child_process";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import pluginTOC from 'eleventy-plugin-toc';
 import CleanCSS from "clean-css";
@@ -95,6 +95,17 @@ export default async function(eleventyConfig) {
 		wrapper: 'div'
 	  });
     eleventyConfig.addDataExtension("yaml", (contents) => yaml.load(contents));
+	const site = yaml.load(readFileSync("_data/metadata.yaml", "utf8"));
+	const feedMetadata = {
+		language: site.language,
+		title: site.title,
+		subtitle: site.description,
+		base: `${site.url}/`,
+		author: {
+			name: "American Indian Law Alliance"
+		}
+	};
+	const feedCollection = { name: "posts", limit: 10 };
 	eleventyConfig.addPlugin(feedPlugin, {
 		type: "atom",
 		outputPath: "/feed/feed.xml",
@@ -105,19 +116,14 @@ export default async function(eleventyConfig) {
 				order: 4
 			}
 		},
-		collection: {
-			name: "posts",
-			limit: 10,
-		},
-		metadata: {
-			language: "en",
-			title: "Blog Title",
-			subtitle: "This is a longer description about your blog.",
-			base: "https://example.com/",
-			author: {
-				name: "Your Name"
-			}
-		}
+		collection: feedCollection,
+		metadata: feedMetadata
+	});
+	eleventyConfig.addPlugin(feedPlugin, {
+		type: "json",
+		outputPath: "/feed/feed.json",
+		collection: feedCollection,
+		metadata: feedMetadata
 	});
 
   const md = new markdownIt({

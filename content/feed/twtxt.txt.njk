@@ -1,0 +1,11 @@
+---
+permalink: /feed/twtxt.txt
+layout: false
+eleventyExcludeFromCollections: true
+---
+# nick = lakeback
+# url = {{ metadata.url }}/feed/twtxt.txt
+# description = {{ metadata.description | safe }}
+{% for post in collections.posts -%}
+{{ post.date.toISOString() }}	{{ post.data.title | replace("\n", " ") | safe }} {{ post.url | htmlBaseUrl(metadata.url) }}
+{% endfor -%}
