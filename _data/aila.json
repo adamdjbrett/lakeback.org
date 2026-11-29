@@ -10,6 +10,7 @@
     "url": "https://aila.ngo/",
     "mainEntityOfPage": "https://aila.ngo/about/",
     "taxID": "13-3755285",
+    "nonprofitStatus": "Nonprofit501c3",
     "logo": {
       "@type": "ImageObject",
       "@id": "https://aila.ngo/#logo",
