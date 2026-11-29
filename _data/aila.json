@@ -7,15 +7,15 @@
     "alternateName": "AILA",
     "description": "The American Indian Law Alliance (AILA) is an Indigenous, non-profit, non-partisan organization that works with Indigenous nations, communities, and organizations in our struggle for sovereignty, human rights, and social justice for our peoples.",
     "disambiguatingDescription": "A non-governmental organization (NGO) in consultative status with the United Nations Economic & Social Council (ECOSOC), and a U.S. 501(c)(3) nonprofit organization.",
-    "url": "https://aila.ngo/",
-    "mainEntityOfPage": "https://aila.ngo/about/",
+    "url": "https://www.aila.ngo/",
+    "mainEntityOfPage": "https://www.aila.ngo/about/",
     "taxID": "13-3755285",
     "nonprofitStatus": "Nonprofit501c3",
     "logo": {
       "@type": "ImageObject",
       "@id": "https://aila.ngo/#logo",
-      "url": "https://aila.ngo/icon-512x512.png",
-      "contentUrl": "https://aila.ngo/icon-512x512.png",
+      "url": "https://www.aila.ngo/icon-512x512.png",
+      "contentUrl": "https://www.aila.ngo/icon-512x512.png",
       "width": 512,
       "height": 512,
       "caption": "American Indian Law Alliance"
@@ -48,7 +48,7 @@
         "@type": "ContactPoint",
         "contactType": "general inquiries",
         "email": "aila@aila.ngo",
-        "url": "https://aila.ngo/contact/",
+        "url": "https://www.aila.ngo/contact/",
         "availableLanguage": "en"
       },
       {
@@ -60,7 +60,7 @@
       {
         "@type": "ContactPoint",
         "contactType": "speaker requests",
-        "url": "https://aila.ngo/request-a-speaker/",
+        "url": "https://www.aila.ngo/request-a-speaker/",
         "availableLanguage": "en"
       }
     ],
@@ -72,7 +72,7 @@
       "honorificSuffix": "Esq.",
       "birthDate": "1947",
       "deathDate": "2015",
-      "mainEntityOfPage": "https://aila.ngo/about/our-history/in-memoriam-tonya-gonnella-frichner/",
+      "mainEntityOfPage": "https://www.aila.ngo/about/our-history/in-memoriam-tonya-gonnella-frichner/",
       "description": "Onondaga Nation, Snipe Clan. Founded the American Indian Law Alliance in 1989.",
       "sameAs": "https://en.wikipedia.org/wiki/Tonya_Gonnella_Frichner"
     },
@@ -129,7 +129,7 @@
     "potentialAction": {
       "@type": "DonateAction",
       "name": "Support AILA",
-      "target": "https://aila.ngo/give/",
+      "target": "https://www.aila.ngo/give/",
       "recipient": { "@id": "https://aila.ngo/#organization" }
     },
     "sameAs": [
@@ -164,7 +164,7 @@
       "alternateName": ["Gaeñ hia uh", "Betty Hill (Lyons)", "Betty Lyons"],
       "jobTitle": "President & Executive Director",
       "description": "Citizen of the Onondaga Nation, Snipe Clan. President and Executive Director of the American Indian Law Alliance, a delegate of the Onondaga Nation to the UN Permanent Forum on Indigenous Issues since its first session in 2001, and a member of the Haudenosaunee External Relations Committee.",
-      "image": "https://aila.ngo/assets/images/content/Betty-Lyons-2020-scaled.webp",
+      "image": "https://www.aila.ngo/assets/images/content/Betty-Lyons-2020-scaled.webp",
       "url": "https://podcast.lakeback.org/bios/betty-lyons-hill/",
       "worksFor": { "@id": "https://aila.ngo/#organization" },
       "alumniOf": [
@@ -183,7 +183,7 @@
       "honorificSuffix": "Esq.",
       "jobTitle": "Advisory Associate",
       "description": "Onondaga heritage. Immigration attorney with MacMurray & Associates in Boston, involved with the American Indian Law Alliance since 2013.",
-      "url": "https://aila.ngo/staff-and-board/",
+      "url": "https://www.aila.ngo/staff-and-board/",
       "worksFor": { "@id": "https://aila.ngo/#organization" }
     },
     {
@@ -193,7 +193,7 @@
       "honorificSuffix": "Ph.D.",
       "jobTitle": "Operations Manager & International Research Associate",
       "description": "Scholar of religion, media, and law, involved with the American Indian Law Alliance since 2016. Ph.D. in religion, Syracuse University.",
-      "image": "https://aila.ngo/assets/images/content/AdamDJBrett-scaled-e1705700661150.webp",
+      "image": "https://www.aila.ngo/assets/images/content/AdamDJBrett-scaled-e1705700661150.webp",
       "url": "https://podcast.lakeback.org/bios/adam-dj-brett/",
       "sameAs": ["https://adamdjbrett.com", "https://www.linkedin.com/in/adamdjbrett/"],
       "worksFor": { "@id": "https://aila.ngo/#organization" },
@@ -206,7 +206,7 @@
       "alternateName": ["Patricia (Patty) Vogt", "Patty Vogt"],
       "jobTitle": "Program Coordinator and Caseworker",
       "description": "Onondaga descent, Snipe Clan. Program Coordinator and Caseworker at the American Indian Law Alliance, after more than 20 years working for the Onondaga Nation.",
-      "image": "https://aila.ngo/assets/images/content/Patty-Gabriel.webp",
+      "image": "https://www.aila.ngo/assets/images/content/Patty-Gabriel.webp",
       "url": "https://podcast.lakeback.org/bios/patricia-nolan-vogt/",
       "worksFor": { "@id": "https://aila.ngo/#organization" },
       "alumniOf": { "@type": "CollegeOrUniversity", "name": "Onondaga Community College" }
@@ -218,8 +218,8 @@
       "alternateName": "Missey Rank",
       "jobTitle": "Archivist and Event Specialist",
       "description": "Akwesasne Mohawk Nation, Wolf Clan. Former Executive Director of the Iroquois Lacrosse Association and the First Nations Lacrosse Association.",
-      "image": "https://aila.ngo/assets/images/content/Melissa-Rank.webp",
-      "url": "https://aila.ngo/staff-and-board/",
+      "image": "https://www.aila.ngo/assets/images/content/Melissa-Rank.webp",
+      "url": "https://www.aila.ngo/staff-and-board/",
       "worksFor": { "@id": "https://aila.ngo/#organization" },
       "alumniOf": { "@type": "CollegeOrUniversity", "name": "Onondaga Community College" }
     },
@@ -230,7 +230,7 @@
       "alternateName": ["Gwahuntiyosta", "Tina Hill Thomas"],
       "jobTitle": "Consultant",
       "description": "Onondaga Nation, Eel Clan. Cultural educator and traditional Haudenosaunee foods caterer, formerly an Education Associate at the Skä•noñh Great Law of Peace Center.",
-      "image": "https://aila.ngo/assets/images/content/tina-thomas-central-current.webp",
+      "image": "https://www.aila.ngo/assets/images/content/tina-thomas-central-current.webp",
       "url": "https://podcast.lakeback.org/bios/tina-thomas/",
       "worksFor": { "@id": "https://aila.ngo/#organization" }
     },
@@ -241,8 +241,8 @@
       "honorificPrefix": "Chief",
       "jobTitle": "Emeritus Board Member",
       "description": "Onondaga Nation Turtle Clan Faith Keeper, member chief of the Onondaga Council of Chiefs and the Grand Council of the Haudenosaunee Confederacy, and Professor Emeritus at SUNY Buffalo.",
-      "image": "https://aila.ngo/assets/images/content/oren.webp",
-      "url": "https://aila.ngo/staff-and-board/",
+      "image": "https://www.aila.ngo/assets/images/content/oren.webp",
+      "url": "https://www.aila.ngo/staff-and-board/",
       "sameAs": "https://en.wikipedia.org/wiki/Oren_Lyons",
       "memberOf": { "@id": "https://aila.ngo/#organization" },
       "alumniOf": { "@type": "CollegeOrUniversity", "name": "Syracuse University" },
@@ -261,8 +261,8 @@
       "name": "Herb Frichner",
       "jobTitle": "Emeritus Board Member",
       "description": "Fashion marketing entrepreneur, founder of Panache New York, Ltd., and adjunct associate professor at the Fashion Institute of Technology.",
-      "image": "https://aila.ngo/assets/images/content/herb.webp",
-      "url": "https://aila.ngo/staff-and-board/",
+      "image": "https://www.aila.ngo/assets/images/content/herb.webp",
+      "url": "https://www.aila.ngo/staff-and-board/",
       "memberOf": { "@id": "https://aila.ngo/#organization" }
     },
     {
@@ -272,7 +272,7 @@
       "alternateName": "De Ho Wih Da Dis",
       "jobTitle": "Secretary, Board of Directors",
       "description": "Onondaga Nation, Eel Clan. Lacrosse player, coach, and administrator, and guitarist with The Ripcords.",
-      "image": "https://aila.ngo/assets/images/content/rex-lyons.webp",
+      "image": "https://www.aila.ngo/assets/images/content/rex-lyons.webp",
       "url": "https://podcast.lakeback.org/bios/rex-lyons/",
       "memberOf": { "@id": "https://aila.ngo/#organization" }
     },
@@ -283,8 +283,8 @@
       "honorificSuffix": "M.Ed.",
       "jobTitle": "Board Member",
       "description": "Akwesasne Mohawk Nation, Wolf Clan, raised on the Onondaga Nation. More than 40 years in Indian health care and education, retiring from the Indian Health Service in 2011 as external affairs director.",
-      "image": "https://aila.ngo/assets/images/content/leo-nolan-iii-150x150.webp",
-      "url": "https://aila.ngo/staff-and-board/",
+      "image": "https://www.aila.ngo/assets/images/content/leo-nolan-iii-150x150.webp",
+      "url": "https://www.aila.ngo/staff-and-board/",
       "memberOf": { "@id": "https://aila.ngo/#organization" },
       "alumniOf": [
         { "@type": "CollegeOrUniversity", "name": "Syracuse University" },
@@ -299,8 +299,8 @@
       "honorificSuffix": "MD",
       "jobTitle": "Board Member",
       "description": "Oneida, Wolf Clan. Assistant Dean for Diversity at SUNY Upstate Medical University and a board-certified obstetrician and gynecologist.",
-      "image": "https://aila.ngo/assets/images/content/Brian-Thompson.webp",
-      "url": "https://aila.ngo/staff-and-board/",
+      "image": "https://www.aila.ngo/assets/images/content/Brian-Thompson.webp",
+      "url": "https://www.aila.ngo/staff-and-board/",
       "memberOf": { "@id": "https://aila.ngo/#organization" }
     },
     {
@@ -309,7 +309,7 @@
       "name": "Elyse Crouse",
       "jobTitle": "Board Member",
       "description": "Onondaga Nation, Hawk Clan.",
-      "url": "https://aila.ngo/staff-and-board/",
+      "url": "https://www.aila.ngo/staff-and-board/",
       "memberOf": { "@id": "https://aila.ngo/#organization" }
     }
   ],
