@@ -21,7 +21,7 @@ Published November 2025
 
 ### **Endorsing organizations:**
 
-* [American Indian Law Alliance](https://aila.ngo)
+* [American Indian Law Alliance](https://www.aila.ngo)
 * [Neighbors of the Onondaga Nation (NOON)](https://peacecouncil.net/noon)
 * [Syracuse Peace Council](https://peacecouncil.net)
 * [We of Italian and Syracuse Heritage (WISH)](https://wishcny.org)

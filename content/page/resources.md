@@ -11,7 +11,7 @@ permalink: /resources/
 * [The Doctrine of Discovery Project](https://doctrineofdiscovery.org)
 * [Mapping the Doctrine of Discovery Podcast](https://podcast.doctrineofdiscovery.org)
 * [Doctrine of Christian Discovery Podcast](https://megaphone.link/AOOOI9257433215)
-* [Doctrine of Discovery Educational Booklet (PDF)](https://aila.ngo/wp-content/uploads/2022/05/Doctrine-of-Discovery-Booklet-rev3.1.pdf)
+* [Doctrine of Discovery Educational Booklet (PDF)](https://www.aila.ngo/assets/documents/Doctrine-of-Discovery-Booklet-rev3.1.pdf)
 * [The Rights of Mother Earth and the International Work Combatting the Doctrine](https://youtu.be/5YGXPo_9d2I?si=HSXx-T-oYAzYqDA4)
 * [Two Row Wampum and Canandaigua Treaties explained by Jake Edwards](https://www.youtube.com/watch?v=mC2G96C-R0w)
 
