@@ -2,6 +2,24 @@
 <html lang="{{ metadata.language }}" prefix="zotero: http://www.zotero.org/namespaces/export#">
 <head><script src="/js/color.js"></script>
 {% include "partials/seo.njk" %}
+<link href="/pagefind/pagefind-component-ui.css" rel="stylesheet">
+<script src="/pagefind/pagefind-component-ui.js" type="module"></script>
+<style>
+/* Pagefind Component UI in Bootstrap's tokens, which follow data-bs-theme. html:root beats Pagefind's :root defaults. */
+html:root {
+  --pf-text: var(--bs-body-color);
+  --pf-text-secondary: var(--bs-secondary-color);
+  --pf-text-muted: var(--bs-secondary-color);
+  --pf-background: var(--bs-body-bg);
+  --pf-border: var(--bs-border-color);
+  --pf-border-focus: var(--bs-primary);
+  --pf-hover: var(--bs-tertiary-bg);
+  --pf-skeleton: var(--bs-secondary-bg);
+  --pf-skeleton-shine: var(--bs-tertiary-bg);
+  --pf-mark: var(--bs-body-color);
+  --pf-font: var(--bs-body-font-family);
+}
+</style>
 </head>
 <body>
 {% set css %} {% include "style/main.css" %} {% endset %}
@@ -12,5 +30,16 @@
 {{ content | safe }}
 </main>
 {% include "partials/footer.njk" %}
+{# Site-wide search dialog; the navbar's <pagefind-modal-trigger> opens it. #}
+<pagefind-modal reset-on-close></pagefind-modal>
+<script type="module">
+  // Pagefind binds only the platform key (Command on Mac, Control elsewhere); accept both everywhere.
+  document.addEventListener('keydown', (e) => {
+    if (e.defaultPrevented || !(e.ctrlKey || e.metaKey) || e.key.toLowerCase() !== 'k') return;
+    if (e.target.closest?.('input, textarea, [contenteditable]')) return;
+    e.preventDefault();
+    document.querySelector('pagefind-modal')?.open();
+  });
+</script>
 </body>
 </html>

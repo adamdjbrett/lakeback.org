@@ -1,10 +1,17 @@
-<link href="/pagefind/pagefind-ui.css" rel="stylesheet">
-<script src="/pagefind/pagefind-ui.js"></script>
-<div class="p-3 p-md-5 rounded shadow-sm bg-light" aria-label="Search Function">
-<div id="search"></div>
+{# Inline search for /search/. Its own instance, so it doesn't share state with the site-wide modal in base.njk. #}
+<div class="p-3 p-md-5 rounded shadow-sm bg-body-tertiary" id="search" aria-label="Search Function">
+  <pagefind-input instance="page" autofocus></pagefind-input>
+  <pagefind-summary instance="page"></pagefind-summary>
+  <pagefind-results instance="page"></pagefind-results>
 </div>
-<script>
-    window.addEventListener('DOMContentLoaded', (event) => {
-        new PagefindUI({ element: "#search", showSubResults: true });
-    });
+<script type="module">
+  // Keep ?q= links working: /search/?q=onondaga
+  const q = new URLSearchParams(location.search).get('q');
+  await customElements.whenDefined('pagefind-input');
+  const input = document.querySelector('#search pagefind-input input');
+  if (q && input) {
+    input.value = q;
+    input.dispatchEvent(new Event('input', { bubbles: true }));
+  }
+  input?.addEventListener('input', () => history.replaceState({}, '', input.value ? `?q=${encodeURIComponent(input.value)}` : location.pathname));
 </script>

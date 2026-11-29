@@ -12,7 +12,7 @@
   "dateModified": {{ post_jsonld_date_modified | dump | safe }},
   "image": {{ post_jsonld_image | dump | safe }},
   "author": {{ (post_jsonld_authors if post_jsonld_authors.length else [{"@id": aila.organization["@id"]}]) | dump | safe }},
-  "publisher": {% include "partials/organization-jsonld.njk" %},
+  "publisher": { "@type": {{ aila.organization["@type"] | dump | safe }}, "@id": {{ aila.organization["@id"] | dump | safe }}, "name": {{ aila.organization.name | dump | safe }}, "url": {{ aila.organization.url | dump | safe }}, "logo": {{ aila.organization.logo.url | dump | safe }} },
   "isPartOf": {
     "@type": "Blog",
     "@id": {{ (metadata.url ~ "/blog/") | dump | safe }},
