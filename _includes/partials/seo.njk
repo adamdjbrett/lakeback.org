@@ -76,6 +76,7 @@
 <link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="{{ metadata.title }}">
 <link rel="alternate" href="{{ metadata.podcast.feed }}" type="application/rss+xml" title="{{ metadata.podcast.title }} (podcast)">
 <meta name="generator" content="{{ eleventy.generator }}">
+<meta name="fediverse:creator" content="@aila@social.lol">
 <script async src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 <script type="application/ld+json">{% include "partials/site-graph-jsonld.njk" %}</script>
 {%- css %}{% include "public/css/bs.css" %}{% endcss %}<style>{% getBundle "css" %}</style>
