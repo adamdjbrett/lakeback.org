@@ -37,15 +37,15 @@
 {% if canonical_url %}<link rel="canonical" href="{{ canonical_url}}"/>{% else %}<link rel="canonical" href="{{ metadata.url }}{{ page.url }}"/>{% endif %}
 {% set seo_creators = [] %}
 {% if is_post and authors %}{% for authorKey in authors %}{% set a = authors | getAuthor(authorKey) %}{% if a and seo_creators.push(a.name) %}{% endif %}{% endfor %}{% endif %}
-{% if not seo_creators.length %}{% set seo_creators = [metadata.organization.name] %}{% endif %}
+{% if not seo_creators.length %}{% set seo_creators = [aila.organization.name] %}{% endif %}
 {# Dublin Core (DC-HTML), every page #}
 <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/">
 <link rel="schema.DCTERMS" href="http://purl.org/dc/terms/">
 <meta name="DC.title" content="{{ seo_title }}">
 {% for n in seo_creators %}<meta name="DC.creator" content="{{ n }}">
 {% endfor %}<meta name="DC.description" content="{{ seo_description }}">
-<meta name="DC.publisher" content="{{ metadata.organization.name }}">
-<meta name="DC.relation" content="{{ metadata.organization.url }}">
+<meta name="DC.publisher" content="{{ aila.organization.name }}">
+<meta name="DC.relation" content="{{ aila.organization.url }}">
 <meta name="DC.identifier" content="{{ canonicalHref }}">
 <meta name="DC.language" content="{{ metadata.language }}">
 <meta name="DC.format" content="text/html">
@@ -70,14 +70,15 @@
 <link rel="describedby" type="application/ld+json" profile="https://schema.org/" href="/metadata.json">
 {% endif %}
 {# lakeback.org is a project and program of AILA: AILA's profiles are this site's identities #}
-<link rel="me" href="{{ metadata.organization.url }}">
-{% for u in metadata.organization.same_as %}<link rel="me" href="{{ u }}">
-{% endfor %}<link rel="me" href="mailto:{{ metadata.organization.email }}">
+<link rel="me" href="{{ aila.organization.url }}">
+{% for u in aila.organization.sameAs %}<link rel="me" href="{{ u }}">
+{% endfor %}<link rel="me" href="mailto:{{ aila.organization.email }}">
 <link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="{{ metadata.title }}">
 <link rel="alternate" href="{{ metadata.podcast.feed }}" type="application/rss+xml" title="{{ metadata.podcast.title }} (podcast)">
 <meta name="generator" content="{{ eleventy.generator }}">
 <meta name="fediverse:creator" content="@aila@social.lol">
 <script async src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 <script type="application/ld+json">{% include "partials/site-graph-jsonld.njk" %}</script>
+{% if is_post %}{% set post = collections.posts | getCollectionItem(page) %}{% if post %}<script type="application/ld+json">{% include "partials/post-jsonld-from-post.njk" %}</script>{% endif %}{% endif %}
 {%- css %}{% include "public/css/bs.css" %}{% endcss %}<style>{% getBundle "css" %}</style>
 {%- js %}{% include "node_modules/@zachleat/heading-anchors/heading-anchors.js" %}{% endjs %}

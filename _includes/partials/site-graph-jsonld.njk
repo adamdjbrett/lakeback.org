@@ -1,10 +1,11 @@
-{%- set orgId = metadata.organization.url ~ "#organization" -%}
+{%- set orgId = aila.organization["@id"] -%}
 {%- set projectId = metadata.url ~ "/#project" -%}
 {
   "@context": "https://schema.org",
   "@graph": [
   {% include "partials/organization-jsonld.njk" %},
-  {
+  {% for p in aila.people %}{{ p | dump | safe }},
+  {% endfor %}  {
     "@type": "Project",
     "@id": {{ projectId | dump | safe }},
     "name": {{ metadata.title | dump | safe }},

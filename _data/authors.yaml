@@ -1,6 +1,6 @@
 - key: aila
   name: "American Indian Law Alliance"
-  jsonld: {"@type": "Organization", "@id": "https://aila.ngo/#organization", "name": "American Indian Law Alliance"}
+  jsonld: {"@type": "NGO", "@id": "https://aila.ngo/#organization", "name": "American Indian Law Alliance"}
   image: "/img/aila-logo.webp"
   cover: "/img/onondaga-lake-east-shoreline.webp"
   bio: "American Indian Law Alliance"
