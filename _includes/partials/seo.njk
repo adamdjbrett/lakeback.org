@@ -8,6 +8,7 @@
 {% if seo_image and "http" not in seo_image %}{% set seo_image = metadata.url ~ seo_image %}{% endif %}
 <title>{{ seo_title }}</title>
 <meta name="description" content="{{ seo_description }}">
+<meta name="neatstats_verification" content="NeatStats:2bea9d3e2b9c37dd">
 {# Open Graph uses property=, Twitter/X uses name= #}
 <meta property="og:type" content="{{ 'article' if is_post else 'website' }}">
 <meta property="og:title" content="{{ seo_title }}">
