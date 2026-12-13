@@ -1,5 +1,5 @@
 <div class="tab-pane fade show active" id="pills-grid" role="tabpanel" aria-labelledby="pills-grid-tab" tabindex="0">
-<div class="row h-feed">
+<div class="row h-feed"><span class="p-name" hidden>{{ metadata.title }}</span>
 {% for post in pagination.items %}
 <article class="post_list_article col-md-6 h-entry">
 <a href="{{post.url}}"><img class="img-fluid img_post_list shadow-sm" width="100%" height="100%" alt="{{post.data.title}}" 

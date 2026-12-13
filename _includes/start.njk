@@ -1,6 +1,8 @@
 ---
 layout: base.njk
 ---
+{% set o = aila.organization %}{% set homeUrl = metadata.url ~ page.url %}
+<div class="h-card" hidden><a class="p-name u-url u-uid" href="{{ homeUrl }}">{{ metadata.title }}</a><img class="u-photo" src="{{ metadata.favicon }}" alt=""><p class="p-note">{{ metadata.description }}</p>{% for s in metadata.metasocial %}{% for k, v in s %}{% if v.startsWith("http") %}<a class="u-url" rel="me" href="{{ v }}">{{ k }}</a>{% endif %}{% endfor %}{% endfor %}<a class="u-url" href="{{ metadata.podcast.url }}/">{{ metadata.podcast.title }}</a><a class="u-url" href="{{ o.url }}">{{ o.name }}</a><span class="p-org h-card"><a class="p-name u-url" href="{{ o.url }}">{{ o.name }}</a></span></div>
 {% include "ui/home/header.njk" %}
 {% include "ui/home/info.njk" %}
 {% include "ui/home/podcast.njk" %}

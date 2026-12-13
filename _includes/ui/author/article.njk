@@ -5,12 +5,13 @@
 </div>  
 {% set authorPosts = collections.all | getPostsByAuthor(author.key) %}
 {% for post in authorPosts %}
-<div class="post_list_article col-md-6">
+<div class="post_list_article col-md-6 h-entry">
 <a href="{{post.url}}" title="{{post.data.title}}"><img class="img-fluid img_post_list shadow-sm" width="100%" height="100%" alt="{{post.data.title}}" 
 src="{{post.data.image}}"/></a>
 <div class="p-3">
-<h3 class="text-body"><a href="{{post.url}}" class="non">{{post.data.title}}</a></h3>
-<p>{{post.data.description}}</p>
+<h3 class="text-body"><a href="{{post.url}}" class="non p-name u-url">{{post.data.title}}</a></h3>
+<p class="p-summary">{{post.data.description}}</p>
+<time class="dt-published" hidden datetime="{{ post.date | htmlDateString }}"></time>
 </div>
 </div>
 {% endfor %}
