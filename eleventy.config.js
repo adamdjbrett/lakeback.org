@@ -22,7 +22,7 @@ export default async function(eleventyConfig) {
 		.addPassthroughCopy({
 			"./public/": "/"
 		})
-		// Explicitly copy favicon to root for https://lakeback.org/favicon.ico
+		// Explicitly copy favicon to root for https://www.lakeback.org/favicon.ico
 		.addPassthroughCopy({
 			"public/img/favicon/favicon.ico": "favicon.ico"
 		})

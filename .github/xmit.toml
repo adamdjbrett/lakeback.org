@@ -1,0 +1,11 @@
+404 = "404.html"
+
+[[redirects]]
+from = "^/blog/2205\\-10\\-13\\-native\\-american\\-land\\-back\\-onondaga\\-lake\\-columbus/?$"
+to = "/blog/2025-10-13-native-american-land-back-onondaga-lake-columbus/"
+permanent = true
+
+[[redirects]]
+from = "^/admin(/(index[.]html)?)?$"
+to = "https://app.pagescms.org/github/adamdjbrett/lakeback.org/main"
+permanent = true

@@ -1,0 +1,452 @@
+---
+media:
+  input: public/img
+  output: "/img"
+content:
+- name: home
+  label: Home
+  type: file
+  path: content/index.md
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: image
+    label: Image
+    type: image
+  - name: information
+    label: Information
+    type: text
+  - name: info
+    label: Info
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: button
+      label: Button
+      type: string
+    - name: url
+      label: URL
+      type: string
+    - name: image
+      label: Image
+      type: image
+    - name: text
+      label: Text
+      type: text
+- name: pages
+  label: Static Page
+  type: collection
+  path: content/page
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: image
+    label: Image
+    type: image
+  - name: show_table_of_content
+    label: Show Table of Content
+    type: boolean
+    default: false
+  - name: button
+    label: Button
+    type: object
+    fields:
+    - name: text
+      label: Text
+      type: string
+    - name: url
+      label: URL
+      type: string
+    - name: open_new_window
+      label: Open New Window
+      type: boolean
+      default: true
+    - name: color
+      label: Color
+      type: object
+      fields:
+      - name: background
+        label: Background
+        type: string
+      - name: text
+        label: Text
+        type: string
+  - name: body
+    label: Body
+    type: rich-text
+  filename: "{primary}.md"
+- name: faq
+  label: FAQ
+  type: file
+  path: content/special/faq.md
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: image
+    label: Image
+    type: image
+  - name: faq_active
+    label: Active FAQ
+    type: object
+    fields:
+    - name: q
+      label: Question
+      type: string
+    - name: a
+      label: Answer
+      type: text
+  - name: faq
+    label: FAQ Items
+    type: object
+    list: true
+    fields:
+    - name: sort
+      label: Sort Order
+      type: number
+    - name: q
+      label: Question
+      type: string
+    - name: a
+      label: Answer
+      type: text
+  - name: faq_end
+    label: FAQ Image
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: image
+      label: Image
+      type: image
+    - name: alt
+      label: Image Alt
+      type: string
+    - name: text
+      label: Text Information
+      type: text
+  - name: permalink
+    label: Permalink
+    type: string
+  - name: body
+    label: Body
+    type: rich-text
+- name: blog
+  label: Blog List Page
+  type: file
+  path: content/special/blog.md
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: image
+    label: Image
+    type: image
+  - name: thumbnail
+    label: Thumbnail
+    type: image
+  - name: layout
+    label: Layout
+    type: string
+    hidden: true
+    default: blog.njk
+  - name: pagination
+    label: Pagination
+    type: object
+    fields:
+    - name: data
+      label: Data
+      type: string
+      hidden: true
+      default: collections.posts
+    - name: size
+      label: Size
+      type: number
+    - name: reverse
+      label: Reverse
+      type: boolean
+  - name: permalink
+    label: Permalink
+    type: string
+    hidden: true
+    default: blog/{% if pagination.pageNumber > 0 %}page-{{ pagination.pageNumber + 1 }}/{% endif %}index.html
+  - name: body
+    label: Body
+    type: rich-text
+- name: post
+  label: Blog Posts
+  type: collection
+  path: content/blog
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: canonical_url
+    label: Canoncial URL
+    type: string
+  - name: date
+    label: Publish Date
+    type: date
+    options:
+      time: true
+  - name: authors
+    label: Authors
+    type: string
+    list: true
+  - name: image
+    label: Featured Image
+    type: image
+  - name: show_table_of_content
+    label: Show Table of Content
+    type: boolean
+    default: false
+  - name: tags
+    label: Tags
+    type: string
+    list: true
+  - name: body
+    label: Body
+    type: rich-text
+  filename: "{primary}.md"
+- name: timeline
+  label: Timeline
+  type: collection
+  path: content/timeline
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: date
+    label: Date
+    type: date
+    options:
+      time: true
+  - name: image
+    label: Image
+    type: image
+  - name: section
+    label: Section
+    type: object
+    fields:
+    - name: image
+      label: Image
+      type: image
+    - name: info
+      label: Info
+      type: string
+  - name: tags
+    label: Tags
+    type: string
+    list: true
+  - name: show_table_of_content
+    label: Show Table of Content
+    type: boolean
+    default: false
+  - name: body
+    label: Body
+    type: rich-text
+  filename: "{primary}.md"
+- name: metadata
+  label: Metadata
+  type: file
+  path: _data/metadata.yaml
+  fields:
+  - name: title
+    label: Site Title
+    type: string
+  - name: description
+    label: Site Description
+    type: text
+  - name: language
+    label: Language
+    type: string
+  - name: locale
+    label: Locale
+    type: string
+  - name: image
+    label: Site Image
+    type: image
+  - name: favicon
+    label: Favicon
+    type: image
+  - name: url
+    label: Site URL
+    type: string
+  - name: search
+    label: Search Text
+    type: string
+  - name: table_of_content_title
+    label: Table of Contents Title
+    type: string
+  - name: formspree_id
+    label: Formspree ID
+    type: string
+  - name: metasocial
+    label: Social Media
+    type: object
+    list: true
+    fields:
+    - name: platform
+      label: Platform
+      type: select
+      options:
+        values:
+        - facebook
+        - twitteruser
+        - twitter
+        - bsky
+    - name: value
+      label: URL/Username
+      type: string
+  - name: navbar
+    label: Navigation Bar
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: sub_title
+      label: Sub Title
+      type: string
+    - name: icon
+      label: Icon
+      type: image
+    - name: nav_list
+      label: Navigation List
+      type: object
+      list: true
+      fields:
+      - name: nav
+        label: Label
+        type: string
+      - name: url
+        label: URL
+        type: string
+    - name: nav_dropdown
+      label: Dropdown Menu
+      type: object
+      fields:
+      - name: title
+        label: Title
+        type: string
+      - name: item
+        label: Items
+        type: object
+        list: true
+        fields:
+        - name: nav
+          label: Label
+          type: string
+        - name: url
+          label: URL
+          type: string
+  - name: faq_active
+    label: Active FAQ
+    type: object
+    fields:
+    - name: q
+      label: Answer
+      type: string
+    - name: a
+      label: Question
+      type: text
+  - name: faq
+    label: FAQ Items
+    type: object
+    list: true
+    fields:
+    - name: sort
+      label: Sort Order
+      type: number
+    - name: q
+      label: Question
+      type: string
+    - name: a
+      label: Answer
+      type: text
+  - name: faq_end
+    label: FAQ Image
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: image
+      label: Image
+      type: image
+    - name: alt
+      label: Image Alt
+      type: string
+    - name: text
+      label: Text Information
+      type: text
+  - name: footer
+    label: Footer
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: item
+      label: Items
+      type: object
+      list: true
+      fields:
+      - name: nav
+        label: Label
+        type: string
+      - name: url
+        label: URL
+        type: string
+  - name: copyrights
+    label: Copyright
+    type: object
+    fields:
+    - name: text1
+      label: Text 1
+      type: string
+    - name: text2
+      label: Text 2
+      type: string
+    - name: text2_url
+      label: Text 2 URL
+      type: string
+  - name: author
+    label: Author
+    type: object
+    fields:
+    - name: name
+      label: Name
+      type: string
+    - name: image
+      label: Image
+      type: image
+    - name: email
+      label: Email
+      type: string
+    - name: url
+      label: URL
+      type: string
