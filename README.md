@@ -1,3 +1,5 @@
+[![Deploy to xmit](https://github.com/adamdjbrett/lakeback.org/actions/workflows/xmit-deploy.yml/badge.svg?branch=main)](https://github.com/adamdjbrett/lakeback.org/actions/workflows/xmit-deploy.yml)
+
 [![Netlify Status](https://api.netlify.com/api/v1/badges/2919169f-daeb-4fcc-9a7c-ab71da318e03/deploy-status)](https://app.netlify.com/projects/lakeback/deploys)
 
 [#lakeback](https://lakeback.org) \| [podcast](https://podcast.lakeback.org)
@@ -82,3 +84,4 @@ Features:
 + Integration new bsky features
 + Update CMS Backend Integration with new Update
 
+Thanks to [xmit.co](https://xmit.co) for hosting.

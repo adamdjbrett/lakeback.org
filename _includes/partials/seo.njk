@@ -78,7 +78,6 @@
 <link rel="alternate" href="{{ metadata.podcast.feed }}" type="application/rss+xml" title="{{ metadata.podcast.title }} (podcast)">
 <meta name="generator" content="{{ eleventy.generator }}">
 <meta name="fediverse:creator" content="@aila@social.lol">
-<script async src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 <script type="application/ld+json">{% include "partials/site-graph-jsonld.njk" %}</script>
 {% if is_post %}{% set post = collections.posts | getCollectionItem(page) %}{% if post %}<script type="application/ld+json">{% include "partials/post-jsonld-from-post.njk" %}</script>{% endif %}{% endif %}
 {%- css %}{% include "public/css/bs.css" %}{% endcss %}<style>{% getBundle "css" %}</style>

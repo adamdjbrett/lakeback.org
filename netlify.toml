@@ -1,3 +1,23 @@
 [build]
 	publish = "_site"
 	command = "npm run build"
+
+# Keep editor bookmarks working while the public site moves to xmit.
+
+[[redirects]]
+  from = "/admin"
+  to = "https://app.pagescms.org/github/adamdjbrett/lakeback.org/main"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/admin/"
+  to = "https://app.pagescms.org/github/adamdjbrett/lakeback.org/main"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/admin/index.html"
+  to = "https://app.pagescms.org/github/adamdjbrett/lakeback.org/main"
+  status = 301
+  force = true
