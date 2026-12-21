@@ -6,8 +6,8 @@
   "scripts": {
     "build": "buildawesome",
     "build-nocolor": "NODE_DISABLE_COLORS=1 buildawesome",
-    "dev": "buildawesome --serve --port=8080 & until curl -s -o /dev/null http://localhost:8080; do sleep 0.5; done; open http://localhost:8080; wait",
-    "start": "buildawesome --serve --quiet --port=8080",
+    "dev": "buildawesome --serve --quiet --port=8080",
+    "start": "npm run dev",
     "debug": "DEBUG='Eleventy*' node node_modules/@awesome.me/buildawesome/cmd.js",
     "debugstart": "DEBUG='Eleventy*' node node_modules/@awesome.me/buildawesome/cmd.js --serve --quiet --port=8080",
     "benchmark": "DEBUG='Eleventy:Benchmark*' node node_modules/@awesome.me/buildawesome/cmd.js"

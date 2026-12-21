@@ -6,7 +6,7 @@ content:
 - name: home
   label: Home
   type: file
-  path: content/index.md
+  path: src/index.md
   fields:
   - name: title
     label: Title
@@ -42,7 +42,7 @@ content:
 - name: pages
   label: Static Page
   type: collection
-  path: content/page
+  path: src/page
   fields:
   - name: title
     label: Title
@@ -88,7 +88,7 @@ content:
 - name: faq
   label: FAQ
   type: file
-  path: content/special/faq.md
+  path: src/special/faq.md
   fields:
   - name: title
     label: Title
@@ -148,7 +148,7 @@ content:
 - name: blog
   label: Blog List Page
   type: file
-  path: content/special/blog.md
+  path: src/special/blog.md
   fields:
   - name: title
     label: Title
@@ -193,7 +193,7 @@ content:
 - name: post
   label: Blog Posts
   type: collection
-  path: content/blog
+  path: src/blog
   fields:
   - name: title
     label: Title
@@ -231,7 +231,7 @@ content:
 - name: timeline
   label: Timeline
   type: collection
-  path: content/timeline
+  path: src/timeline
   fields:
   - name: title
     label: Title
@@ -272,7 +272,7 @@ content:
 - name: metadata
   label: Metadata
   type: file
-  path: _data/metadata.yaml
+  path: src/_data/metadata.yaml
   fields:
   - name: title
     label: Site Title

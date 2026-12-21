@@ -15,7 +15,7 @@ collections:
     files:
       - label: "Home"
         name: "home"
-        file: "content/index.md"
+        file: "src/index.md"
         fields:
           - {label: "Title", name: "title", widget: "string"}
           - {label: "Description", name: "description", widget: "text"}
@@ -34,7 +34,7 @@ collections:
 
   - name: "pages"
     label: "Static Page"
-    folder: "content/page"
+    folder: "src/page"
     create: true
     slug: "{{slug}}"
     fields:
@@ -62,7 +62,7 @@ collections:
     files:
       - label: "FAQ"
         name: "faq"
-        file: "content/special/faq.md"
+        file: "src/special/faq.md"
         fields:
           - {label: "Title", name: "title", widget: "string"}
           - {label: "Description", name: "description", widget: "text"}
@@ -96,7 +96,7 @@ collections:
     files:
       - label: "Blog List Page"
         name: "blog"
-        file: "content/special/blog.md"
+        file: "src/special/blog.md"
         fields:
           - {label: "Title", name: "title", widget: "string"}
           - {label: "Description", name: "description", widget: "text"}
@@ -115,7 +115,7 @@ collections:
 
   - name: "post"
     label: "Blog Posts"
-    folder: "content/blog"
+    folder: "src/blog"
     create: true
     slug: "{{slug}}"
     fields:
@@ -134,7 +134,7 @@ collections:
 
   - name: "timeline"
     label: "Timeline"
-    folder: "content/timeline"
+    folder: "src/timeline"
     create: true
     slug: "{{slug}}"
     fields:
@@ -157,7 +157,7 @@ collections:
 #    files:
 #      - label: "Author Lists"
 #        name: "authors"
-#        file: "_data/authors.yaml"
+#        file: "src/_data/authors.yaml"
 #        widget: "list"
 #        fields:
 #            - {label: "Key", name: "key", widget: "string"}
@@ -194,7 +194,7 @@ collections:
     files:
       - label: "Metadata"
         name: "metadata"
-        file: "_data/metadata.yaml"
+        file: "src/_data/metadata.yaml"
         fields:
           - {label: "Site Title", name: "title", widget: "string"}
           - {label: "Site Description", name: "description", widget: "text"}

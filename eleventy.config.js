@@ -26,8 +26,8 @@ export default async function(eleventyConfig) {
 		.addPassthroughCopy({
 			"public/img/favicon/favicon.ico": "favicon.ico"
 		})
-		.addPassthroughCopy("./content/feed/pretty-atom-feed.xsl");
-	eleventyConfig.addWatchTarget("content/**/*.{svg,webp,png,jpeg}");
+		.addPassthroughCopy("./src/feed/pretty-atom-feed.xsl");
+	eleventyConfig.addWatchTarget("src/**/*.{svg,webp,png,jpeg}");
 	eleventyConfig.addBundle("css", {
 		toFileDirectory: "dist",
 	});
@@ -95,7 +95,7 @@ export default async function(eleventyConfig) {
 		wrapper: 'div'
 	  });
     eleventyConfig.addDataExtension("yaml", (contents) => yaml.load(contents));
-	const site = yaml.load(readFileSync("_data/metadata.yaml", "utf8"));
+	const site = yaml.load(readFileSync("src/_data/metadata.yaml", "utf8"));
 	const feedMetadata = {
 		language: site.language,
 		title: site.title,
@@ -158,9 +158,7 @@ export const config = {
 	markdownTemplateEngine: "njk",
 	htmlTemplateEngine: "njk",
 	dir: {
-		input: "content",
-		includes: "../_includes",
-		data: "../_data",
+		input: "src",
 		output: "_site"
 	},
 
